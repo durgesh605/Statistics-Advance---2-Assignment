@@ -1,0 +1,56 @@
+Statistics Assignment (Questions 1 to 8 with Answers)
+
+Q1: Define the z-statistic and explain its relationship to the standard
+normal distribution. How is the z-statistic used in hypothesis testing?
+Answer: A z-statistic measures how far a sample mean is from the
+population mean in standard deviation units. Formula: Z = (X̄ − μ) / (σ /
+√n). After conversion, the z-score follows the standard normal
+distribution (mean 0, SD 1). In hypothesis testing, the z-statistic is
+used to calculate p-values or compare with critical values to decide
+whether to reject the null hypothesis.
+
+Q2: What is a p-value, and how is it used in hypothesis testing? What
+does it mean if the p-value is very small (e.g., 0.01)? Answer: A
+p-value is the probability of obtaining results at least as extreme as
+the observed sample result assuming the null hypothesis is true. If p ≤
+α, we reject the null hypothesis; if p > α, we fail to reject it. A very
+small p-value (e.g., 0.01) indicates strong evidence against the null
+hypothesis.
+
+Q3: Compare and contrast the binomial and Bernoulli distributions.
+Answer: Bernoulli distribution models a single trial with two outcomes
+(success or failure) and probability p. Binomial distribution models the
+number of successes in n independent Bernoulli trials. Bernoulli has
+mean p and variance p(1−p). Binomial has mean np and variance np(1−p).
+
+Q4: Under what conditions is the binomial distribution used, and how
+does it relate to the Bernoulli distribution? Answer: Binomial is used
+when there are fixed n trials, each independent, two possible outcomes,
+and constant success probability p. A binomial distribution is the sum
+of n independent Bernoulli trials.
+
+Q5: What are the key properties of the Poisson distribution, and when is
+it appropriate to use this distribution? Answer: Poisson models counts
+of rare events over time/space. Parameter λ represents the event rate.
+Mean = λ and variance = λ. Events occur independently. It is useful for
+counts such as calls per minute, emails per hour, or accidents per day.
+
+Q6: Define the terms “probability distribution” and “probability density
+function” (PDF). How does a PDF differ from a probability mass function
+(PMF)? Answer: A probability distribution describes possible values of a
+random variable and their probabilities. PDF applies to continuous
+variables and requires integration to obtain probabilities. PMF applies
+to discrete variables and gives exact probabilities for each value. PMF
+sums to 1; PDF integrates to 1.
+
+Q7: Explain the Central Limit Theorem (CLT) with example. Answer: CLT
+states that when sample size is large, the distribution of sample means
+becomes approximately normal even if the population is not. Example:
+taking repeated samples of size 40 of student heights and plotting their
+means results in an approximately bell-shaped distribution.
+
+Q8: Compare z-scores and t-scores. When should you use a z-score, and
+when should a t-score be applied instead? Answer: Use a z-score when
+population standard deviation is known and/or sample size is large (n ≥
+30). Use a t-score when the population standard deviation is unknown and
+sample size is small (n < 30).
